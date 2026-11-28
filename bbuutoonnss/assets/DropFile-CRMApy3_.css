@@ -1,0 +1,1 @@
+.drag-n-drop{display:flex;position:relative;height:100%}.drag-n-drop .drag-n-drop-overlay{background-color:transparent;position:absolute;top:0;bottom:0;left:0;right:0;z-index:10}.drop-file-story{width:160px;height:80px;border:1px solid #ababab;align-items:center;justify-content:center}.drop-file-story .drag-n-drop-overlay{background:#d3d3d3}
